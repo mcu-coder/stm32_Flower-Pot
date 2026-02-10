@@ -1,0 +1,17 @@
+{
+  "files.associations": {
+    "*.cjson": "jsonc",
+    "*.wxss": "css",
+    "*.wxs": "javascript",
+    "gpio.h": "c",
+    "key.h": "c",
+    "oled_tab.h": "c",
+    "ds18b20.h": "c",
+    "usart.h": "c",
+    "adc.h": "c",
+    "motor_timer.h": "c",
+    "sgp30.h": "c",
+    "oled.h": "c",
+    "stm32f10x_gpio.h": "c"
+  }
+}
